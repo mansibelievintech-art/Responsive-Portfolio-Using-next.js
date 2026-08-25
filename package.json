@@ -1,0 +1,16 @@
+{
+  "name": "new-portfolio-mansi",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/dev.ps1",
+    "build": "node ./node_modules/next/dist/bin/next build",
+    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File ./scripts/start.ps1",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "next": "^16.3.2",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
